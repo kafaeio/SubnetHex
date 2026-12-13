@@ -1,0 +1,6 @@
+{
+  "name": "SubnetHex",
+  "description": "Offline IPv4 & IPv6 subnet calculator, binary/hextet visualizer, VLSM planner, and networking practice quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

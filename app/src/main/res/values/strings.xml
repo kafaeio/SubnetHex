@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">SubnetHex</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_vlsm">VLSM Planner</string>
+    <string name="nav_learn">Learn &amp; Quiz</string>
+
+    <!-- Top App Bar & Accessibility -->
+    <string name="theme_toggle_desc">Switch color theme</string>
+    <string name="copy_all_results">Copy All Results</string>
+    <string name="copied_snackbar">Subnet summary copied to clipboard</string>
+
+    <!-- Calculator Screen -->
+    <string name="ipv4_address_label">IPv4 Address</string>
+    <string name="ipv4_address_hint">e.g. 192.168.1.10</string>
+    <string name="cidr_prefix_label">CIDR Prefix</string>
+    <string name="subnet_mask_dropdown_label">Subnet Mask</string>
+    <string name="binary_grid_title">32-Bit Binary Map</string>
+    <string name="network_bits_label">Network Bits</string>
+    <string name="host_bits_label">Host Bits</string>
+    <string name="summary_section_title">Subnet Summary</string>
+
+    <!-- VLSM Screen -->
+    <string name="vlsm_base_label">Starting Network Block (CIDR)</string>
+    <string name="vlsm_base_hint">e.g. 192.168.10.0/24</string>
+    <string name="vlsm_add_title">Add Department / VLAN</string>
+    <string name="vlsm_name_label">Department / VLAN Name</string>
+    <string name="vlsm_hosts_label">Required Hosts</string>
+    <string name="vlsm_add_button">Add</string>
+    <string name="vlsm_allocations_title">Sorted Subnet Allocations</string>
+    <string name="vlsm_unallocated_title">Remaining Unallocated Space</string>
+    <string name="vlsm_reset_sample">Reset Sample</string>
+
+    <!-- Learn & Quiz Screen -->
+    <string name="quiz_check_answer">Check Answer</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_explanation_title">Step-by-Step Solution</string>
+</resources>
